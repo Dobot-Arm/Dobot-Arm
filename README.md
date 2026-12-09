@@ -10,11 +10,29 @@ SDKs, ROS packages, simulation and research code  ·  [简体中文](README.zh
 
 ## The robots behind the code
 
-|                                                                                                       |                                                                                                              |                                                                                                       |
-| ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
-| ![CRS series collaborative arms](assets/cr-series.png) **CRS · CRA series** 6-axis collaborative arms | ![MG400 desktop 4-axis arm](assets/mg400.png) **MG400** Desktop 4-axis arm                                   | ![Magician series education robots](assets/magician.png) **Magician series** Desktop education robots |
-| ![Nova 6-axis collaborative arm](assets/nova.png) **Nova** 6-axis collaborative arm                   | ![X-Trainer dual-arm AI training platform](assets/x-trainer.png) **X-Trainer** Dual-arm AI training platform | ![Rover X1 quadruped](assets/rover-x1.png) **Rover X1** Quadruped robot                               |
-| ![ATOM-W wheeled humanoid](assets/atom-w.png) **ATOM-W** Wheeled humanoid                             | ![ATOM full-size humanoid](assets/atom.png) **ATOM** Full-size humanoid                                      | ![LUMO compact humanoid](assets/lumo.png) **LUMO** Compact humanoid                                   |
+<table width="860">
+  <tbody>
+  <tr>
+    <td width="260" align="center"><img src="assets/cr-series.png" alt="CRS series collaborative arms" width="180"><br><br><b>CRS · CRA series</b><br><sub>6-axis collaborative arms</sub></td>
+    <td width="260" align="center"><img src="assets/mg400.png" alt="MG400 desktop 4-axis arm" width="180"><br><br><b>MG400</b><br><sub>Desktop 4-axis arm</sub></td>
+    <td width="260" align="center"><img src="assets/magician.png" alt="Magician series education robots" width="180"><br><br><b>Magician series</b><br><sub>Desktop education robots</sub></td>
+  </tr>
+  </tbody>
+  <tbody>
+  <tr>
+    <td width="260" align="center"><img src="assets/nova.png" alt="Nova 6-axis collaborative arm" width="180"><br><br><b>Nova</b><br><sub>6-axis collaborative arm</sub></td>
+    <td width="260" align="center"><img src="assets/x-trainer.png" alt="X-Trainer dual-arm AI training platform" width="180"><br><br><b>X-Trainer</b><br><sub>Dual-arm AI training platform</sub></td>
+    <td width="260" align="center"><img src="assets/rover-x1.png" alt="Rover X1 quadruped" width="180"><br><br><b>Rover X1</b><br><sub>Quadruped robot</sub></td>
+  </tr>
+  </tbody>
+  <tbody>
+  <tr>
+    <td width="260" align="center"><img src="assets/atom-w.png" alt="ATOM-W wheeled humanoid" width="180"><br><br><b>ATOM-W</b><br><sub>Wheeled humanoid</sub></td>
+    <td width="260" align="center"><img src="assets/atom.png" alt="ATOM full-size humanoid" width="180"><br><br><b>ATOM</b><br><sub>Full-size humanoid</sub></td>
+    <td width="260" align="center"><img src="assets/lumo.png" alt="LUMO compact humanoid" width="180"><br><br><b>LUMO</b><br><sub>Compact humanoid</sub></td>
+  </tr>
+  </tbody>
+</table>
 
 ## Which robot do you have?
 

@@ -10,11 +10,29 @@ SDK、ROS 包、仿真与研究代码  ·  [English](README.md)
 
 ## 代码背后的机器人
 
-|                                                               |                                                                        |                                                                  |
-| ------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| ![CRS 系列协作机械臂](assets/cr-series.png) **CRS · CRA 系列** 六轴协作机械臂 | ![MG400 桌面四轴机械臂](assets/mg400.png) **MG400** 桌面四轴机械臂                   | ![Magician 系列教育机器人](assets/magician.png) **Magician 系列** 桌面教育机器人 |
-| ![Nova 六轴协作机械臂](assets/nova.png) **Nova** 六轴协作机械臂             | ![X-Trainer 双臂 AI 训练平台](assets/x-trainer.png) **X-Trainer** 双臂 AI 训练平台 | ![Rover X1 四足机器人](assets/rover-x1.png) **Rover X1** 四足机器人        |
-| ![ATOM-W 轮式人形机器人](assets/atom-w.png) **ATOM-W** 轮式人形机器人       | ![ATOM 全尺寸人形机器人](assets/atom.png) **ATOM** 全尺寸人形机器人                    | ![LUMO 小型人形机器人](assets/lumo.png) **LUMO** 小型人形机器人                |
+<table width="860">
+  <tbody>
+  <tr>
+    <td width="260" align="center"><img src="assets/cr-series.png" alt="CRS 系列协作机械臂" width="180"><br><br><b>CRS · CRA 系列</b><br><sub>六轴协作机械臂</sub></td>
+    <td width="260" align="center"><img src="assets/mg400.png" alt="MG400 桌面四轴机械臂" width="180"><br><br><b>MG400</b><br><sub>桌面四轴机械臂</sub></td>
+    <td width="260" align="center"><img src="assets/magician.png" alt="Magician 系列教育机器人" width="180"><br><br><b>Magician 系列</b><br><sub>桌面教育机器人</sub></td>
+  </tr>
+  </tbody>
+  <tbody>
+  <tr>
+    <td width="260" align="center"><img src="assets/nova.png" alt="Nova 六轴协作机械臂" width="180"><br><br><b>Nova</b><br><sub>六轴协作机械臂</sub></td>
+    <td width="260" align="center"><img src="assets/x-trainer.png" alt="X-Trainer 双臂 AI 训练平台" width="180"><br><br><b>X-Trainer</b><br><sub>双臂 AI 训练平台</sub></td>
+    <td width="260" align="center"><img src="assets/rover-x1.png" alt="Rover X1 四足机器人" width="180"><br><br><b>Rover X1</b><br><sub>四足机器人</sub></td>
+  </tr>
+  </tbody>
+  <tbody>
+  <tr>
+    <td width="260" align="center"><img src="assets/atom-w.png" alt="ATOM-W 轮式人形机器人" width="180"><br><br><b>ATOM-W</b><br><sub>轮式人形机器人</sub></td>
+    <td width="260" align="center"><img src="assets/atom.png" alt="ATOM 全尺寸人形机器人" width="180"><br><br><b>ATOM</b><br><sub>全尺寸人形机器人</sub></td>
+    <td width="260" align="center"><img src="assets/lumo.png" alt="LUMO 小型人形机器人" width="180"><br><br><b>LUMO</b><br><sub>小型人形机器人</sub></td>
+  </tr>
+  </tbody>
+</table>
 
 ## 我该从哪个仓库开始
 
