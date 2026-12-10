@@ -2,16 +2,30 @@
 
 ![DOBOT 开源：SDK、ROS 2 包与研究代码](assets/banner.svg)
 
-### Dobot 机器人开源软件
+<h3 align="center">Dobot 机器人开源软件</h3>
 
-协作机械臂 · 桌面机械臂 · 足式机器人 · 人形机器人  
-SDK、ROS 包、仿真与研究代码  ·  [English](README.md)
+<p align="center">
+协作机械臂 · 桌面机械臂 · 足式机器人 · 人形机器人<br>
+SDK、ROS 包、仿真与研究代码
+</p>
 
-[![官网](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-dobot--robots.com-0B1220?style=flat-square&logo=googlechrome&logoColor=white)](https://www.dobot-robots.com/)
-[![YouTube](https://img.shields.io/badge/YouTube-0B1220?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@DobotRobotics)
-[![X](https://img.shields.io/badge/X-0B1220?style=flat-square&logo=x&logoColor=white)](https://x.com/DobotRobotics)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/dobotrobotics)  
-[机器人](#代码背后的机器人)  ·  [选型](#我该从哪个仓库开始)  ·  [仓库一览](#仓库一览)
+<p align="center">
+简体中文 · <a href="README.md">English</a> · <a href="#代码背后的机器人">机器人</a> · <a href="#我该从哪个仓库开始">选型</a> · <a href="#仓库一览">仓库一览</a>
+</p>
+
+<p align="center">
+<img alt="Robot" src="https://img.shields.io/badge/Robot-9%20platforms-2F6BFF?style=flat-square&amp;labelColor=0B1220">
+<img alt="Platform" src="https://img.shields.io/badge/Platform-ROS%201%20%C2%B7%20ROS%202-E67E22?style=flat-square&amp;labelColor=0B1220">
+<img alt="Language" src="https://img.shields.io/badge/Language-Python%20%C2%B7%20C%2B%2B%20%C2%B7%20LabVIEW-2F6BFF?style=flat-square&amp;labelColor=0B1220">
+<img alt="Protocol" src="https://img.shields.io/badge/Protocol-TCP%2FIP%20%C2%B7%20DDS-2EA44F?style=flat-square&amp;labelColor=0B1220">
+</p>
+
+<p align="center">
+<a href="https://www.dobot-robots.com/"><img alt="dobot-robots.com" src="https://img.shields.io/badge/dobot--robots.com-0B1220?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
+<a href="https://www.youtube.com/@DobotRobotics"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-0B1220?style=flat-square&amp;logo=youtube&amp;logoColor=white"></a>
+<a href="https://x.com/DobotRobotics"><img alt="X" src="https://img.shields.io/badge/X-0B1220?style=flat-square&amp;logo=x&amp;logoColor=white"></a>
+<a href="https://www.linkedin.com/company/dobotrobotics"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
+</p>
 
 ## 代码背后的机器人
 

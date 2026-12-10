@@ -2,16 +2,30 @@
 
 ![DOBOT open source — SDKs, ROS 2 packages and research code](assets/banner.svg)
 
-### Open-source software for Dobot robots
+<h3 align="center">Open-source software for Dobot robots</h3>
 
-Collaborative arms · Desktop arms · Legged robots · Humanoids  
-SDKs, ROS packages, simulation and research code  ·  [简体中文](README.zh-CN.md)
+<p align="center">
+Collaborative arms · Desktop arms · Legged robots · Humanoids<br>
+SDKs, ROS packages, simulation and research code
+</p>
 
-[![dobot-robots.com](https://img.shields.io/badge/dobot--robots.com-0B1220?style=flat-square&logo=googlechrome&logoColor=white)](https://www.dobot-robots.com/)
-[![YouTube](https://img.shields.io/badge/YouTube-0B1220?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@DobotRobotics)
-[![X](https://img.shields.io/badge/X-0B1220?style=flat-square&logo=x&logoColor=white)](https://x.com/DobotRobotics)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/dobotrobotics)  
-[Robots](#the-robots-behind-the-code)  ·  [Start here](#which-robot-do-you-have)  ·  [Repositories](#repositories)
+<p align="center">
+<a href="README.zh-CN.md">简体中文</a> · English · <a href="#the-robots-behind-the-code">Robots</a> · <a href="#which-robot-do-you-have">Start here</a> · <a href="#repositories">Repositories</a>
+</p>
+
+<p align="center">
+<img alt="Robot" src="https://img.shields.io/badge/Robot-9%20platforms-2F6BFF?style=flat-square&amp;labelColor=0B1220">
+<img alt="Platform" src="https://img.shields.io/badge/Platform-ROS%201%20%C2%B7%20ROS%202-E67E22?style=flat-square&amp;labelColor=0B1220">
+<img alt="Language" src="https://img.shields.io/badge/Language-Python%20%C2%B7%20C%2B%2B%20%C2%B7%20LabVIEW-2F6BFF?style=flat-square&amp;labelColor=0B1220">
+<img alt="Protocol" src="https://img.shields.io/badge/Protocol-TCP%2FIP%20%C2%B7%20DDS-2EA44F?style=flat-square&amp;labelColor=0B1220">
+</p>
+
+<p align="center">
+<a href="https://www.dobot-robots.com/"><img alt="dobot-robots.com" src="https://img.shields.io/badge/dobot--robots.com-0B1220?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
+<a href="https://www.youtube.com/@DobotRobotics"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-0B1220?style=flat-square&amp;logo=youtube&amp;logoColor=white"></a>
+<a href="https://x.com/DobotRobotics"><img alt="X" src="https://img.shields.io/badge/X-0B1220?style=flat-square&amp;logo=x&amp;logoColor=white"></a>
+<a href="https://www.linkedin.com/company/dobotrobotics"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
+</p>
 
 ## The robots behind the code
 
