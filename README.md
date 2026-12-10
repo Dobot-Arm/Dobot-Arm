@@ -263,10 +263,6 @@ SDKs, ROS packages, simulation and research code  ·  [简体中文](README.zh
     <td align="left" width="360"><a href="https://github.com/Dobot-Arm/DRobotMaintenanceTool">DRobotMaintenanceTool</a></td>
     <td align="left" width="486">Robot maintenance utility</td>
   </tr>
-  <tr>
-    <td align="left" width="360"><a href="https://github.com/Dobot-Arm/Guangdong_Collegiate_Computing_Competition">Guangdong_Collegiate_Computing_Competition</a></td>
-    <td align="left" width="486">Reference code for the embodied-manipulation challenge</td>
-  </tr>
   </tbody>
 </table>
 

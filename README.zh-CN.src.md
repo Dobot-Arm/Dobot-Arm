@@ -95,7 +95,6 @@ SDK、ROS 包、仿真与研究代码  ·  [English](README.md)
 | [DobotVisionStudio_QtModule](https://github.com/Dobot-Arm/DobotVisionStudio_QtModule) | 连接 Dobot 机器人与 Hikrobot 视觉的 Qt 模块 |
 | [DobotCameraCalibrate](https://github.com/Dobot-Arm/DobotCameraCalibrate) | 相机标定工具 |
 | [DRobotMaintenanceTool](https://github.com/Dobot-Arm/DRobotMaintenanceTool) | 机器人维护工具 |
-| [Guangdong_Collegiate_Computing_Competition](https://github.com/Dobot-Arm/Guangdong_Collegiate_Computing_Competition) | 广东省计算机设计大赛具身操作应用场景挑战赛参考代码 |
 
 #### 应用示例
 

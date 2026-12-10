@@ -263,10 +263,6 @@ SDK、ROS 包、仿真与研究代码  ·  [English](README.md)
     <td align="left" width="360"><a href="https://github.com/Dobot-Arm/DRobotMaintenanceTool">DRobotMaintenanceTool</a></td>
     <td align="left" width="486">机器人维护工具</td>
   </tr>
-  <tr>
-    <td align="left" width="360"><a href="https://github.com/Dobot-Arm/Guangdong_Collegiate_Computing_Competition">Guangdong_Collegiate_Computing_Competition</a></td>
-    <td align="left" width="486">广东省计算机设计大赛具身操作应用场景挑战赛参考代码</td>
-  </tr>
   </tbody>
 </table>
 

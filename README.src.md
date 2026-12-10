@@ -95,7 +95,6 @@ SDKs, ROS packages, simulation and research code  ·  [简体中文](README.zh
 | [DobotVisionStudio_QtModule](https://github.com/Dobot-Arm/DobotVisionStudio_QtModule) | Qt modules that bridge Dobot robots and Hikrobot vision |
 | [DobotCameraCalibrate](https://github.com/Dobot-Arm/DobotCameraCalibrate) | Camera calibration tool |
 | [DRobotMaintenanceTool](https://github.com/Dobot-Arm/DRobotMaintenanceTool) | Robot maintenance utility |
-| [Guangdong_Collegiate_Computing_Competition](https://github.com/Dobot-Arm/Guangdong_Collegiate_Computing_Competition) | Reference code for the embodied-manipulation challenge |
 
 #### Application demos
 
