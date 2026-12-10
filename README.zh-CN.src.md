@@ -7,7 +7,10 @@
 协作机械臂 · 桌面机械臂 · 足式机器人 · 人形机器人  
 SDK、ROS 包、仿真与研究代码  ·  [English](README.md)
 
-![官网](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-dobot--robots.com-0B1220?style=flat-square&logo=googlechrome&logoColor=white)![YouTube](https://img.shields.io/badge/YouTube-0B1220?style=flat-square&logo=youtube&logoColor=white)![X](https://img.shields.io/badge/X-0B1220?style=flat-square&logo=x&logoColor=white)![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=white)  
+[![官网](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-dobot--robots.com-0B1220?style=flat-square&logo=googlechrome&logoColor=white)](https://www.dobot-robots.com/)
+[![YouTube](https://img.shields.io/badge/YouTube-0B1220?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@DobotRobotics)
+[![X](https://img.shields.io/badge/X-0B1220?style=flat-square&logo=x&logoColor=white)](https://x.com/DobotRobotics)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/dobotrobotics)  
 [机器人](#代码背后的机器人)  ·  [选型](#我该从哪个仓库开始)  ·  [仓库一览](#仓库一览)
 
 ## 代码背后的机器人
