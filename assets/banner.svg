@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260" role="img" aria-label="Dobot Robotics open source">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070D"/>
+      <stop offset="0.55" stop-color="#0A1424"/>
+      <stop offset="1" stop-color="#0F2140"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2E6BFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#2E6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.6" cy="1.6" r="1.6" fill="#8FB0E6" opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="260" fill="url(#bg)"/>
+  <rect width="1280" height="260" fill="url(#dots)"/>
+  <ellipse cx="1100" cy="10" rx="420" ry="250" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#3B7BFF">
+    <circle cx="1215" cy="272" r="150" stroke-opacity="0.55" stroke-width="1.6"/>
+    <circle cx="1215" cy="272" r="235" stroke-opacity="0.30" stroke-width="1.4"/>
+    <circle cx="1215" cy="272" r="320" stroke-opacity="0.16" stroke-width="1.2"/>
+    <circle cx="1215" cy="272" r="405" stroke-opacity="0.08" stroke-width="1"/>
+  </g>
+  <g fill="#5B93FF">
+    <circle cx="1079" cy="208" r="4" fill-opacity="0.9"/>
+    <circle cx="988" cy="146" r="3" fill-opacity="0.6"/>
+    <circle cx="1176" cy="96" r="2.6" fill-opacity="0.45"/>
+  </g>
+
+  <g transform="translate(77,64) scale(3.0)" fill="#2E6BFF">
+    <path d="M26.1,6.5L26.1,6.5L15.6,0.4c-0.9-0.5-2-0.5-2.9,0L2.2,6.5C1.4,7,0.8,7.9,0.8,8.9v12.1c0,1,0.5,2,1.4,2.5l10.5,6.1c0.9,0.5,2,0.5,2.9,0l10.5-6.1c0.9-0.5,1.4-1.5,1.4-2.5V8.9C27.6,7.9,27,7,26.1,6.5z M10.1,14L10.1,14l0,7.3l-2-1.1c-0.9-0.5-1.4-1.5-1.4-2.5v-5.4c0-1,0.5-2,1.4-2.5l4.6-2.7c0.9-0.5,2-0.5,2.9,0l2,1.1L11.2,12C10.5,12.4,10.1,13.1,10.1,14z M21.7,17.7c0,1-0.5,2-1.4,2.5l-4.6,2.7c-0.9,0.5-2,0.5-2.9,0l-2-1.2l6.4-3.7c0.7-0.4,1.1-1.2,1.1-2V8.7l2,1.2c0.9,0.5,1.4,1.5,1.4,2.5L21.7,17.7z"/>
+  </g>
+  <rect x="200" y="52" width="42" height="3" fill="#2E6BFF"/>
+  <text x="256" y="60" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#7E9AC6">OPEN SOURCE</text>
+
+  <text x="198" y="152" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="74" font-weight="700" letter-spacing="4" fill="#FFFFFF">DOBOT ROBOTICS</text>
+
+  <text x="201" y="198" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#A9BBD6">SDKs, ROS 2 packages and research code for arms, legged robots and humanoids.</text>
+</svg>
