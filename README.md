@@ -7,7 +7,7 @@
 Collaborative arms · Desktop arms · Legged robots · Humanoids  
 SDKs, ROS packages, simulation and research code  ·  [简体中文](README.zh-CN.md)
 
-![dobot-robots.com](https://img.shields.io/badge/dobot--robots.com-0B1220?style=flat-square&logo=googlechrome&logoColor=white)![YouTube](https://img.shields.io/badge/YouTube-0B1220?style=flat-square&logo=youtube&logoColor=white)![X](https://img.shields.io/badge/X-0B1220?style=flat-square&logo=x&logoColor=white)![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=white)  
+<a href="https://www.dobot-robots.com/"><img src="https://img.shields.io/badge/dobot--robots.com-0B1220?style=flat-square&logo=googlechrome&logoColor=white" alt="dobot-robots.com"></a> ![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=flat-square&logo=linkedin&logoColor=white)  
 [Robots](#the-robots-behind-the-code)  ·  [Start here](#which-robot-do-you-have)  ·  [Repositories](#repositories)
 
 ## The robots behind the code
