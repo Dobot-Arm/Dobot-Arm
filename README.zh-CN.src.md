@@ -138,7 +138,7 @@ SDK、ROS 包、仿真与研究代码
 |:--|:--|
 | [dobot_quad_sdk](https://github.com/Dobot-Team/dobot_quad_sdk) | Rover X1 开发套件：底层走 CycloneDDS、高层走 gRPC，提供 C++ 与 Python |
 | [dobot_rover_simulation](https://github.com/Dobot-Team/dobot_rover_simulation) | 四足强化学习训练（基于 legged_gym / Isaac Gym）与 sim2real 部署 |
-| [dobot_track](https://github.com/Dobot-Team/dobot_track) | DobotTrack：面向四足人员跟随的目标锚定 VLA —— 训练、Habitat 评测与模型权重（[项目页](https://dobot-team.github.io/dobottrack-web/)） |
+| [dobot_track](https://github.com/Dobot-Team/dobot_track) | DobotTrack：面向四足人员跟随的目标锚定 VLA —— 训练、Habitat 评测与模型权重（[项目页](https://dobot-team.github.io/dobottrack-web/) · [arXiv](https://arxiv.org/abs/2611.09041)） |
 | [dobot_roam](https://github.com/Dobot-Team/dobot_roam) | DobotRoam：一套共享 VLA 策略同时做漫游与运动意图导航（[项目页](https://dobot-team.github.io/dobotroam-web/)） |
 | [dobot_ethernet_master_sdk](https://github.com/Dobot-Team/dobot_ethernet_master_sdk) | 以太网 UDP 实时伺服 SDK —— 最多 30 个电机、1 ms 通信周期（专有许可） |
 | [dobot_quad_integrated](https://github.com/Dobot-Edu/dobot_quad_integrated) | Rover X1 综合示例：语音、深度避障、IMU 平衡与 RViz 的 ROS 2 工程 |

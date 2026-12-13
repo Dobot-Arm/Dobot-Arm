@@ -365,7 +365,7 @@ SDK、ROS 包、仿真与研究代码
   </tr>
   <tr>
     <td align="left" width="360"><a href="https://github.com/Dobot-Team/dobot_track">dobot_track</a></td>
-    <td align="left" width="486">DobotTrack：面向四足人员跟随的目标锚定 VLA —— 训练、Habitat 评测与模型权重（<a href="https://dobot-team.github.io/dobottrack-web/">项目页</a>）</td>
+    <td align="left" width="486">DobotTrack：面向四足人员跟随的目标锚定 VLA —— 训练、Habitat 评测与模型权重（<a href="https://dobot-team.github.io/dobottrack-web/">项目页</a> · <a href="https://arxiv.org/abs/2611.09041">arXiv</a>）</td>
   </tr>
   <tr>
     <td align="left" width="360"><a href="https://github.com/Dobot-Team/dobot_roam">dobot_roam</a></td>

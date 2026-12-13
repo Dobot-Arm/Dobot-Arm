@@ -365,7 +365,7 @@ SDKs, ROS packages, simulation and research code
   </tr>
   <tr>
     <td align="left" width="360"><a href="https://github.com/Dobot-Team/dobot_track">dobot_track</a></td>
-    <td align="left" width="486">DobotTrack: target-grounded VLA for quadruped person following — training, Habitat evaluation, weights (<a href="https://dobot-team.github.io/dobottrack-web/">project page</a>)</td>
+    <td align="left" width="486">DobotTrack: target-grounded VLA for quadruped person following — training, Habitat evaluation, weights (<a href="https://dobot-team.github.io/dobottrack-web/">project page</a> · <a href="https://arxiv.org/abs/2611.09041">arXiv</a>)</td>
   </tr>
   <tr>
     <td align="left" width="360"><a href="https://github.com/Dobot-Team/dobot_roam">dobot_roam</a></td>

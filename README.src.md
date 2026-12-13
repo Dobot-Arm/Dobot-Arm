@@ -138,7 +138,7 @@ SDKs, ROS packages, simulation and research code
 |:--|:--|
 | [dobot_quad_sdk](https://github.com/Dobot-Team/dobot_quad_sdk) | Rover X1 development kit: CycloneDDS for low-level control, gRPC for the high-level API, C++ and Python |
 | [dobot_rover_simulation](https://github.com/Dobot-Team/dobot_rover_simulation) | RL training (legged_gym on Isaac Gym) and sim2real deployment for the quadruped |
-| [dobot_track](https://github.com/Dobot-Team/dobot_track) | DobotTrack: target-grounded VLA for quadruped person following — training, Habitat evaluation, weights ([project page](https://dobot-team.github.io/dobottrack-web/)) |
+| [dobot_track](https://github.com/Dobot-Team/dobot_track) | DobotTrack: target-grounded VLA for quadruped person following — training, Habitat evaluation, weights ([project page](https://dobot-team.github.io/dobottrack-web/) · [arXiv](https://arxiv.org/abs/2611.09041)) |
 | [dobot_roam](https://github.com/Dobot-Team/dobot_roam) | DobotRoam: roaming and motion-intent navigation from one shared VLA policy ([project page](https://dobot-team.github.io/dobotroam-web/)) |
 | [dobot_ethernet_master_sdk](https://github.com/Dobot-Team/dobot_ethernet_master_sdk) | Ethernet/UDP real-time servo SDK — up to 30 motors at a 1 ms cycle (proprietary license) |
 | [dobot_quad_integrated](https://github.com/Dobot-Edu/dobot_quad_integrated) | Rover X1 demo: voice control, depth avoidance, IMU balance and RViz in one ROS 2 stack |
